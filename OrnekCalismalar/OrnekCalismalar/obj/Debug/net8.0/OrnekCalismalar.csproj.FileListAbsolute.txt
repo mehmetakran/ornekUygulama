@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\bin\Debug\net8.0\OrnekCalismalar.exe
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\bin\Debug\net8.0\OrnekCalismalar.deps.json
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\bin\Debug\net8.0\OrnekCalismalar.runtimeconfig.json
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\bin\Debug\net8.0\OrnekCalismalar.dll
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\bin\Debug\net8.0\OrnekCalismalar.pdb
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.AssemblyInfo.cs
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.dll
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\refint\OrnekCalismalar.dll
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.pdb
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\OrnekCalismalar.genruntimeconfig.cache
+C:\Users\HP\Desktop\Nesneye Yönelik Programlama\NYPSamples\OrnekCalismalar\OrnekCalismalar\obj\Debug\net8.0\ref\OrnekCalismalar.dll
